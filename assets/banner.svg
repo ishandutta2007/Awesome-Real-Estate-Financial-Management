@@ -1,0 +1,228 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for title text -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#38bdf8;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a855f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for subtitle text -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#94a3b8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#64748b;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing lines -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#38bdf8;stop-opacity:0.3" />
+      <stop offset="50%" style="stop-color:#a855f7;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:0.3" />
+    </linearGradient>
+    
+    <!-- Pattern for grid lines -->
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="url(#flowGradient)" stroke-width="0.5" opacity="0.3"/>
+    </pattern>
+    
+    <!-- Glow filter for text -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Soft shadow filter -->
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Subtle animated grid background -->
+  <rect width="1200" height="300" fill="url(#gridPattern)" opacity="0.4">
+    <animate attributeName="opacity" values="0.2;0.4;0.2" dur="8s" repeatCount="indefinite"/>
+  </rect>
+  
+  <!-- Floating geometric shapes - animated -->
+  <!-- Shape 1: Floating hexagon -->
+  <g transform="translate(150, 80)">
+    <polygon points="0,-30 26,-15 26,15 0,30 -26,15 -26,-15" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.6">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.6;0.3" dur="4s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="0,-20 17,-10 17,10 0,20 -17,10 -17,-10" fill="url(#flowGradient)" opacity="0.2">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="15s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+  
+  <!-- Shape 2: Floating square -->
+  <g transform="translate(1050, 60)">
+    <rect x="-25" y="-25" width="50" height="50" fill="none" stroke="#a855f7" stroke-width="1.5" opacity="0.5">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.5;0.2" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-15" y="-15" width="30" height="30" fill="url(#flowGradient)" opacity="0.15">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  
+  <!-- Shape 3: Floating triangle -->
+  <g transform="translate(200, 220)">
+    <polygon points="0,-25 22,12 -22,12" fill="none" stroke="#f472b6" stroke-width="1.5" opacity="0.5">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.5;0.3" dur="6s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+  
+  <!-- Shape 4: Floating circle -->
+  <g transform="translate(1000, 200)">
+    <circle r="20" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.4">
+      <animate attributeName="r" values="15;25;15" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.4;0.2" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="10" fill="url(#flowGradient)" opacity="0.2">
+      <animate attributeName="r" values="8;12;8" dur="3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Shape 5: Small diamond -->
+  <g transform="translate(400, 40)">
+    <polygon points="0,-15 12,0 0,15 -12,0" fill="none" stroke="#a855f7" stroke-width="1" opacity="0.4">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.4;0.2" dur="3s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+  
+  <!-- Shape 6: Another diamond -->
+  <g transform="translate(800, 260)">
+    <polygon points="0,-12 10,0 0,10 -10,0" fill="url(#flowGradient)" opacity="0.2">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+  
+  <!-- Flowing wave lines - animated -->
+  <g opacity="0.3" filter="url(#softShadow)">
+    <path d="M0,180 Q300,140 600,180 T1200,180" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="10,5">
+      <animate attributeName="stroke-dashoffset" from="0" to="30" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,220 Q300,260 600,220 T1200,220" fill="none" stroke="#a855f7" stroke-width="1.5" stroke-dasharray="15,10">
+      <animate attributeName="stroke-dashoffset" from="30" to="0" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.25;0.15" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,140 Q400,100 800,140 T1200,140" fill="none" stroke="#f472b6" stroke-width="1" stroke-dasharray="8,8">
+      <animate attributeName="stroke-dashoffset" from="0" to="16" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.2;0.1" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- Particle effects - small animated dots -->
+  <g>
+    <circle cx="100" cy="100" r="2" fill="#38bdf8" opacity="0.6">
+      <animate attributeName="cy" values="100;80;100" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="100;110;100" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.6;0.3" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1100" cy="120" r="1.5" fill="#a855f7" opacity="0.5">
+      <animate attributeName="cy" values="120;140;120" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="1100;1090;1100" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.5;0.2" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="300" cy="50" r="1" fill="#f472b6" opacity="0.5">
+      <animate attributeName="cy" values="50;70;50" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.5;0.2" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="900" cy="250" r="2" fill="#38bdf8" opacity="0.4">
+      <animate attributeName="cy" values="250;230;250" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.4;0.2" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="500" cy="30" r="1.5" fill="#a855f7" opacity="0.4">
+      <animate attributeName="cy" values="30;50;30" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.4;0.2" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="700" cy="280" r="1" fill="#f472b6" opacity="0.4">
+      <animate attributeName="cy" values="280;260;280" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.4;0.2" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Connecting lines between shapes (subtle network effect) -->
+  <g stroke="url(#flowGradient)" stroke-width="0.5" opacity="0.15" stroke-dasharray="5,10">
+    <line x1="150" y1="80" x2="400" y2="40">
+      <animate attributeName="stroke-dashoffset" from="0" to="15" dur="5s" repeatCount="indefinite"/>
+    </line>
+    <line x1="150" y1="80" x2="200" y2="220">
+      <animate attributeName="stroke-dashoffset" from="5" to="20" dur="6s" repeatCount="indefinite"/>
+    </line>
+    <line x1="1050" y1="60" x2="1000" y2="200">
+      <animate attributeName="stroke-dashoffset" from="0" to="15" dur="4s" repeatCount="indefinite"/>
+    </line>
+    <line x1="1050" y1="60" x2="800" y2="260">
+      <animate attributeName="stroke-dashoffset" from="10" to="25" dur="7s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Title - FOREGROUND -->
+  <text x="600" y="125" 
+        font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="42" 
+        font-weight="800" 
+        text-anchor="middle" 
+        fill="url(#titleGradient)"
+        filter="url(#glow)"
+        letter-spacing="1.5px">
+    Awesome Real Estate Financial Management
+  </text>
+  
+  <!-- Subtitle - FOREGROUND -->
+  <text x="600" y="175" 
+        font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="18" 
+        font-weight="400" 
+        text-anchor="middle" 
+        fill="url(#subtitleGradient)"
+        letter-spacing="0.5px">
+    Curated SaaS &amp; Open-Source Tools for Property Accounting, Lease Management &amp; Investment Analytics
+  </text>
+  
+  <!-- Decorative accent line under title -->
+  <g transform="translate(600, 185)">
+    <line x1="-120" y1="0" x2="120" y2="0" stroke="url(#titleGradient)" stroke-width="3" stroke-linecap="round" opacity="0.6">
+      <animate attributeName="stroke-dashoffset" from="240" to="0" dur="2s" repeatCount="1"/>
+    </line>
+    <circle r="4" fill="url(#titleGradient)" opacity="0.8">
+      <animate attributeName="r" from="0" to="4" dur="1s" begin="1.5s" fill="freeze"/>
+    </circle>
+  </g>
+  
+  <!-- Version badge -->
+  <g transform="translate(600, 220)">
+    <rect x="-80" y="-12" width="160" height="24" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1" opacity="0.9"/>
+    <text x="0" y="4" 
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+          font-size="11" 
+          font-weight="600" 
+          text-anchor="middle" 
+          fill="#94a3b8"
+          letter-spacing="0.5px">
+      Updated: March 2026  •  Community Curated
+    </text>
+  </g>
+  
+  <!-- Bottom subtle glow -->
+  <rect x="0" y="260" width="1200" height="40" fill="url(#flowGradient)" opacity="0.1">
+    <animate attributeName="opacity" values="0.05;0.15;0.05" dur="6s" repeatCount="indefinite"/>
+  </rect>
+</svg>
