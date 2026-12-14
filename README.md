@@ -2,6 +2,15 @@
 
 ![Banner](assets/banner.svg)
 
+<!-- Badges -->
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+</p>
+<p align="right">
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
 ## 📊 Sector Overview & Market Dynamics
 
 The **global real estate property management software market** was valued at **~$18.5B in 2023** and is projected to reach **~$35B+ by 2030** (CAGR ~9–10%). The sector is **moderately concentrated at the enterprise/institutional tier** (Yardi, MRI, RealPage dominate >60% of large-portfolio spend) but **highly fragmented in the SMB/mid-market** where 50+ vendors compete. No single "winner-take-all" dynamic exists across segments—buyer needs diverge sharply by asset class (multifamily vs. commercial vs. development) and role (operator vs. investor vs. developer).
@@ -80,6 +89,26 @@ The **global real estate property management software market** was valued at **~
 - **SaaS platforms serve different segments**: Yardi and MRI target institutional portfolios; AppFolio and Buildium target SMB property managers; Juniper Square and Dealpath target investors and fund managers; Northspyre targets developers. These are not interchangeable—evaluate against your specific role (operator, investor, developer).
 - **Commercial modules exist within open-source ERPs**: UltimateImmo for Dolibarr adds French property management but is a paid add-on, not free software.
 - **Self-hosting shifts compliance and security responsibility**: Rent rolls, tenant PII, and financial records require access controls, backups, and audit trails. None of the open-source projects above claim SOC 2 or equivalent certifications.
+
+---
+
+## 💖 Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing improvements
+- 📢 **Sharing** with your network
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support helps maintain and expand this resource for the real estate financial management community. Thank you! 🙏
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Real-Estate-Financial-Management&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Real-Estate-Financial-Management&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Real-Estate-Financial-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Real-Estate-Financial-Management&type=date&legend=top-left)
 
 ---
 
